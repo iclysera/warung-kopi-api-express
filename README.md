@@ -27,13 +27,14 @@ Sebuah REST API sebagai "sistem pusat" yang bisa dipakai kasir, barista, maupun 
 
 ## 📡 Daftar Endpoint
 
-| Method | Endpoint  | Fungsi              | Status Sukses |
-| ------ | --------- | ------------------- | ------------- |
-| GET    | `/`       | Cek server hidup    | 200           |
-| GET    | `/menu`   | Lihat semua menu    | 200           |
-| POST   | `/menu`   | Tambah menu baru    | 201           |
-| GET    | `/orders` | Lihat semua pesanan | 200           |
-| POST   | `/orders` | Buat pesanan baru   | 201           |
+| Method | Endpoint    | Fungsi                 | Status Sukses |
+| ------ | ----------- | ---------------------- | ------------- |
+| GET    | `/`         | Cek server hidup       | 200           |
+| GET    | `/menu`     | Lihat semua menu       | 200           |
+| GET    | `/menu/:id` | Lihat detail satu menu | 200           |
+| POST   | `/menu`     | Tambah menu baru       | 201           |
+| GET    | `/orders`   | Lihat semua pesanan    | 200           |
+| POST   | `/orders`   | Buat pesanan baru      | 201           |
 
 ### Contoh Request & Response
 
